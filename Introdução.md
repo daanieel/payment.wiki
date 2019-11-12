@@ -1,0 +1,1 @@
+Este pacote permite gerenciar cobranças de transações.
