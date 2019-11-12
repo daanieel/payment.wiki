@@ -1,8 +1,8 @@
 Este pacote permite gerenciar cobranças de transações.
 
-Instalação# 
+#Instalação 
 
-Primeiro passo## 
+##Primeiro passo
 Comece instalando a biblioteca utilizando o comando
 `composer require octo/payment`
 
