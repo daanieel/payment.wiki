@@ -11,3 +11,10 @@ Comece instalando a biblioteca utilizando o comando
 Adicione o ServiceProvider ao array de providers no arquivo `config/app.php`
 
 `Octo\Payment\ServiceProvider::class,`
+
+### Terceiro passo
+Adicione em seu arquivo `.env` as variáveis
+
+`PAYMENT_TABLE_PREFIX=`
+
+Voce pode adicionar um prefixo as tabelas que serão criadas no banco de dados. Não esqueça de adicionar um separador como no exemplo: `pay_` `payment.`
