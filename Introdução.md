@@ -13,7 +13,7 @@ Adicione o ServiceProvider ao array de providers no arquivo `config/app.php`
 `Octo\Payment\ServiceProvider::class,`
 
 ### Terceiro passo
-configurar as variáveis de ambiente no seu arquivo `.env` as variáveis
+configurar as variáveis de ambiente no seu arquivo `.env`
 
 `PAYMENT_TABLE_PREFIX=`
 
