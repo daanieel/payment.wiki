@@ -29,3 +29,4 @@ Além de configurar a moeda, você também pode especificar um código de idioma
 
 `PAYMENT_CURRENCY_LOCALE=pt_BR`
 
+:warning: **Importante**: Para usar códigos de idioma diferentes, verifique se a extensão `ext-intl` do PHP está instalada e configurada no seu servidor!
