@@ -18,3 +18,14 @@ configurar as variáveis de ambiente no seu arquivo `.env`
 `PAYMENT_TABLE_PREFIX=`
 
 Voce pode adicionar um prefixo as tabelas que serão criadas no banco de dados. Não esqueça de adicionar um separador como no exemplo: `pay_` `payment.`
+
+### Configuração da Moeda
+A moeda padrão é o Real Brasileiro (BRL). Você pode alterar a moeda padrão configurando a variável de ambiente `PAYMENT_CURRENCY` :
+
+`PAYMENT_CURRENCY=us`
+
+
+Além de configurar a moeda, você também pode especificar um código de idioma a ser usado para formatar valores monetários para exibição. Internamente, utilizamos a classe [NumberFormatter](https://www.php.net/manual/en/class.numberformatter.php) do PHP para definir a localidade da moeda:
+
+`PAYMENT_CURRENCY_LOCALE=pt_BR`
+
