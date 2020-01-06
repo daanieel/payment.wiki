@@ -5,7 +5,7 @@ Este pacote permite gerenciar cobranças de transações.
 ### Primeiro passo
 Comece instalando a biblioteca utilizando o comando
 
-`composer require octo/payment`
+`composer require daanieel/payment`
 
 ### Segundo passo
 Adicione o ServiceProvider ao array de providers no arquivo `config/app.php`
