@@ -31,3 +31,18 @@ Além de configurar a moeda, você também pode especificar um código de idioma
 `PAYMENT_CURRENCY_LOCALE=pt_BR`
 
 :warning: **Importante**: Para usar códigos de idioma diferentes, verifique se a extensão `ext-intl` do PHP está instalada e configurada no seu servidor!
+
+### Quarto passo
+
+**Copie a configuração do pacote para sua configuração local com o comando de publicação**
+
+`php artisan vendor:publish --tag=config`
+
+**Copie também os arquivos de style para os exemplos**
+
+`php artisan vendor:publish --tag=public --force`
+
+### Quinto passo
+Certifique-se de ter configurado um banco de dados e use o comando :
+
+`php artisan migrate`
